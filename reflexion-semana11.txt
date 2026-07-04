@@ -1,0 +1,10 @@
+Una base de datos es esencial para registrar, centralizar y estructurar cada reporte o causa ciudadana de manera organizada.
+Esta persistencia de datos permite hacer un seguimiento histórico y auditar el avance de las problemáticas en la comunidad.
+La autenticación de usuarios garantiza la legitimidad del proceso, validando que quien participa sea una persona real y no un bot.
+Este control de acceso previene el spam, el fraude en las votaciones y la manipulación malintencionada de la plataforma.
+Por su parte, la protección de información es un pilar ético y legal indispensable para construir confianza en la ciudadanía.
+El anonimato o resguardo de la identidad evita posibles represalias hacia los veedores que denuncian irregularidades locales.
+Además, bloquear el acceso público a datos sensibles como cédulas o teléfonos mitiga el riesgo de suplantación de identidad.
+Garantizar la seguridad del sistema blinda la infraestructura contra ataques informáticos que busquen alterar la base de datos.
+La combinación de estos tres componentes transforma las quejas informales en herramientas de control social altamente confiables.
+En definitiva, estas tecnologías aseguran un entorno democrático, transparente, escalable y totalmente seguro para el usuario.

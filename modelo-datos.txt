@@ -1,0 +1,41 @@
+Entidad: Incidencia
+
+Campos principales:
+
+id
+
+titulo
+
+descripcion
+
+categoria
+
+estado
+
+coordenadas
+
+fecha_creacion
+
+Propósito:
+Centralizar la información de los problemas e irregularidades reportados por los ciudadanos
+para gestionar su solución, geolocalizarlos en el mapa interactivo y hacer un seguimiento
+público de su ciclo de vida.
+
+Entidad: Evidencia
+
+Campos principales:
+
+id
+
+incidencia_id
+
+tipo_archivo
+
+url_archivo
+
+fecha_subida
+
+Propósito:
+Vincular material probatorio (como fotografías, documentos PDF o videos) a cada incidencia
+registrada, garantizando la veracidad de la denuncia y proporcionando contexto visual a los
+líderes y entidades responsables.

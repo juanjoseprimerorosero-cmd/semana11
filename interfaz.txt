@@ -1,0 +1,36 @@
+La estructura visual se organiza en dos secciones principales:
+
+## 1. Formulario de Creación
+
+Es un bloque limpio y directo para que el ciudadano registre su iniciativa en pocos segundos.
+
+* **Campo de Título:** Un espacio breve para definir la problemática (ej: *"Reparación del puente peatonal de la Comuna 2"*).
+* **Campo de Descripción:** Un cuadro de texto amplio para detallar la situación, los días que lleva el problema y el impacto en la comunidad.
+* **Selector de Categoría:** Un menú desplegable simple (Vías, Iluminación, Seguridad, Medio Ambiente) para clasificar la causa.
+* **Botón de Acción:** Un botón prominente con el texto **"Publicar Causa"** que guarda la información e interactúa directamente con el flujo de automatización.
+
+---
+
+## 2. Vista de Causas Disponibles (Muro Comunitario)
+
+Un contenedor dinámico que despliega las causas en forma de tarjetas independientes (*cards*), organizadas cronológicamente desde la más reciente.
+
+Cada tarjeta contiene:
+
+* **Encabezado:** Título de la causa en negrita, la categoría con un color distintivo y la fecha de publicación.
+* **Cuerpo:** El texto descriptivo con el detalle del problema.
+* **Zona de Interacción:** Ubicada en la base de la tarjeta, la cual integra:
+* **Contador de apoyos:** Un número visible y en tiempo real (ej: `🔥 142 apoyos`) que resalta la urgencia comunitaria del caso.
+* **Botón para apoyar:** Un botón con un ícono claro (como un pulgar arriba o un
+corazón) y el texto **"Apoyar Causa"**. Al presionarlo, el contador se incrementa
+instantáneamente y el botón cambia de estado visual para indicar que el voto fue
+registrado.
+
+
+
+---
+
+> 🔒 **Nota de Privacidad y Seguridad:** Las tarjetas solo muestran datos públicos del problema
+(qué pasa y dónde ocurre). Bajo ninguna circunstancia se expone el nombre, correo,
+documento de identidad o ubicación en tiempo real del ciudadano que creó la causa o de
+quienes la apoyaron.

@@ -1,0 +1,6 @@
+El login es el proceso de autenticación que valida la identidad de un usuario para permitirle el acceso al sistema.
+Las rutas deben estar protegidas para evitar que personas no autorizadas manipulen código o alteren el funcionamiento de la plataforma.
+Esta restricción garantiza que los usuarios comunes no accedan a paneles administrativos ni modifiquen bases de datos clave.
+En el entorno público jamás deben exponerse credenciales de acceso, contraseñas, tokens de seguridad ni llaves de la API.
+Tampoco se pueden mostrar datos sensibles de los ciudadanos, como sus números de cédula, correos o teléfonos de contacto.
+Proteger estos endpoints previene filtraciones masivas, ataques informáticos y el uso indebido de la información comunitaria.
